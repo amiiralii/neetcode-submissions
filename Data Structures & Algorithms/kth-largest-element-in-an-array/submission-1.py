@@ -1,0 +1,10 @@
+import heapq
+class Solution:
+    def findKthLargest(self, nums: List[int], k: int) -> int:
+        nums = [n*-1 for n in nums]
+        heapq.heapify(nums)
+        for _ in range(k):
+            kth_min = heapq.heappop(nums)
+        return kth_min * -1
+
+        
